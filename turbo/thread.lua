@@ -29,7 +29,7 @@ local thread = {}
 thread.Thread = class("Thread")
 
 --- The Thread class is implemented with C fork, and allows the user to create 
--- a seperate thread that runs independently of the main thread, but can
+-- a separate thread that runs independently of the main thread, but can
 -- communicate with each other over a AF_UNIX socket. Useful for long and heavy
 -- tasks that can not be yielded. Also useful for running shell commands etc.
 -- Usage:
